@@ -2,7 +2,7 @@
 layout: page
 title: Causality Mount (October 2026 - December 2026)
 description: Software stack for a servo-based pan/tilt mount on the i.MX8MP, with FreeRTOS firmware on the Cortex-M7, an RPMsg kernel module, a C library and a CLI tool.
-img: assets/img/Causality_Mount/sweepDemo.gif
+img: assets/img/Causality_Mount/mountDemo.gif
 importance: 1
 category: Embedded-Linux
 ---
@@ -129,14 +129,14 @@ int main(void)
 <h1 style="text-align: center;">Demo</h1>
 
 <div class="row">
-    <div class="col-md-4">
-        {% include figure.liquid path="assets/img/Causality_Mount/nodDemo.gif" class="img-fluid rounded z-depth-1" alt="The mount tilting up and down" caption="trace nod" %}
+    <div class="col-12">
+        {% include figure.liquid path="assets/img/Causality_Mount/nodDemo.gif" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="360px" alt="The mount tilting up and down" caption="trace nod" %}
     </div>
-    <div class="col-md-4">
-        {% include figure.liquid path="assets/img/Causality_Mount/sweepDemo.gif" class="img-fluid rounded z-depth-1" alt="The mount panning from side to side" caption="trace sweep" %}
+    <div class="col-12">
+        {% include figure.liquid path="assets/img/Causality_Mount/sweepDemo.gif" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="360px" alt="The mount panning from side to side" caption="trace sweep" %}
     </div>
-    <div class="col-md-4">
-        {% include figure.liquid path="assets/img/Causality_Mount/interactiveDemo.gif" class="img-fluid rounded z-depth-1" alt="The mount being steered with the keyboard" caption="interactive" %}
+    <div class="col-12">
+        {% include figure.liquid path="assets/img/Causality_Mount/interactiveDemo.gif" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="360px" alt="The mount being steered with the keyboard" caption="interactive" %}
     </div>
 </div>
 
