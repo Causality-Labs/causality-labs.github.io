@@ -276,6 +276,11 @@ ninja.data = [{
           description: "A Bluetooth Low Energy system for real-time proximity detection between electromagnetic sensors and probes, featuring dual PCB modules and a custom PC interface with visual and audio feedback",
           section: "Projects",handler: () => {
               window.location.href = "/projects/BLE_Prox_Dect/";
+            },},{id: "projects-causality-mount-october-2026-december-2026",
+          title: 'Causality Mount (October 2026 - December 2026)',
+          description: "Software stack for a servo-based pan/tilt mount on the i.MX8MP, with FreeRTOS firmware on the Cortex-M7, an RPMsg kernel module, a C library and a CLI tool.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/Causality_Mount/";
             },},{id: "projects-causality-soc-june-2025-august-2025",
           title: 'Causality SoC (June 2025 - August 2025)',
           description: "Custom FPGA SoC on Basys 3 using Verilog and C, featuring a flexible HAL and Snake game demo",
