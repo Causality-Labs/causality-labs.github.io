@@ -129,14 +129,14 @@ int main(void)
 <h1 style="text-align: center;">Demo</h1>
 
 <div class="row">
-    <div class="col-12">
-        {% include figure.liquid path="assets/img/Causality_Mount/nodDemo.gif" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="360px" alt="The mount tilting up and down" caption="trace nod" %}
+    <div class="col-4">
+        {% include figure.liquid path="assets/img/Causality_Mount/nodDemo.gif" class="img-fluid rounded z-depth-1" alt="The mount tilting up and down" caption="trace nod" %}
     </div>
-    <div class="col-12">
-        {% include figure.liquid path="assets/img/Causality_Mount/sweepDemo.gif" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="360px" alt="The mount panning from side to side" caption="trace sweep" %}
+    <div class="col-4">
+        {% include figure.liquid path="assets/img/Causality_Mount/sweepDemo.gif" class="img-fluid rounded z-depth-1" alt="The mount panning from side to side" caption="trace sweep" %}
     </div>
-    <div class="col-12">
-        {% include figure.liquid path="assets/img/Causality_Mount/interactiveDemo.gif" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="360px" alt="The mount being steered with the keyboard" caption="interactive" %}
+    <div class="col-4">
+        {% include figure.liquid path="assets/img/Causality_Mount/interactiveDemo.gif" class="img-fluid rounded z-depth-1" alt="The mount being steered with the keyboard" caption="interactive" %}
     </div>
 </div>
 
