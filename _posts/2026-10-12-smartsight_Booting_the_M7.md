@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: Adding Cortex-M7 support to the FRDM-i.MX8MP BSP (smartsight P1)
 date: 2026-10-12 10:40:16
 description: How to add Cortex-M7 support to the FRDM-i.MX8MP Yocto BSP so Linux can boot and talk to the M7 core.

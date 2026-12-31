@@ -15,8 +15,6 @@ category: Embedded-Linux
 
         <p>The project spans the full stack. It contains FreeRTOS firmware that moves the servos, a Linux kernel module that talks to the firmware, a C library (<code>libpantilt</code>) for application programs, and a CLI tool (<code>pantilt-cli</code>) for driving the mount from a terminal.</p>
 
-        <p>The background is covered in two posts: <a href="{% post_url 2026-10-12-smartsight_Booting_the_M7 %}">adding Cortex-M7 support to the board</a> and <a href="{% post_url 2026-10-21-smartsight_rpmsg %}">how RPMsg works</a>.</p>
-
         <p>Source code for this project can be found here: <a href="https://github.com/Causality-Labs/Causality-Mount" target="_blank" rel="noopener">Causality Mount</a>.</p>
     </div>
 </div>

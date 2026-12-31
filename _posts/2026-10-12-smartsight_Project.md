@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: The smartsight project
 date: 2026-10-12 09:40:16
 description: Introducing smartsight, real-time object tracking on a heterogeneous i.MX8MP (A53 + NPU + M7).

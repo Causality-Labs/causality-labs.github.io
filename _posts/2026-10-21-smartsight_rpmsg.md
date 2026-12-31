@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: Understanding the RPMsg architecture (smartsight P2)
 date: 2026-10-21 09:40:16
 description: A look at how RPMsg lets the Cortex-A53 cores and the Cortex-M7 on the i.MX 8M Plus talk to each other.
