@@ -30,40 +30,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "post-understanding-the-rpmsg-architecture-smartsight-p2",
-        
-          title: "Understanding the RPMsg architecture (smartsight P2)",
-        
-        description: "A look at how RPMsg lets the Cortex-A53 cores and the Cortex-M7 on the i.MX 8M Plus talk to each other.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/smartsight_rpmsg/";
-          
-        },
-      },{id: "post-adding-cortex-m7-support-to-the-frdm-i-mx8mp-bsp-smartsight-p1",
-        
-          title: "Adding Cortex-M7 support to the FRDM-i.MX8MP BSP (smartsight P1)",
-        
-        description: "How to add Cortex-M7 support to the FRDM-i.MX8MP Yocto BSP so Linux can boot and talk to the M7 core.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/smartsight_Booting_the_M7/";
-          
-        },
-      },{id: "post-the-smartsight-project",
-        
-          title: "The smartsight project",
-        
-        description: "Introducing smartsight, real-time object tracking on a heterogeneous i.MX8MP (A53 + NPU + M7).",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/smartsight_Project/";
-          
-        },
-      },{id: "post-mcu-co-how-to-write-a-command-line-tool-in-c-mcu-co-p9",
+        },{id: "post-mcu-co-how-to-write-a-command-line-tool-in-c-mcu-co-p9",
         
           title: "mcu-co How to write a command-line tool in C (mcu-co P9)",
         
