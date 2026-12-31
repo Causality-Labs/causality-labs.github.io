@@ -4,6 +4,7 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - Causality-Labs/Causality-Mount
   - Causality-Labs/Causality_SoC
   - Causality-Labs/mcu-co_firmware
   - Causality-Labs/mcu-co_sdk
